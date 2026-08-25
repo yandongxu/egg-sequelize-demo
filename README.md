@@ -1,3 +1,5 @@
+
+
 # egg-sequelize-demo
 
 egg-sequelize-demo
@@ -6,7 +8,7 @@ egg-sequelize-demo
 
 - Use `npm run db:migrate:create migration-name` to create migration file
 - Use `npm run db:migrate` to migrate
-- Use `npm run db:migrate:rollback` to rollback migration
+- Use `npm run db:migrate:rollback` to rollback the last migration
 
 ## Seed
 
